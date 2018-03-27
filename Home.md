@@ -8,13 +8,18 @@ An initial model will be constructed by the author without any learnings from ad
 
 The goal for all visualization should be that a common understanding is conveyed to users. Information visualization theory such as escaping the flatlands and Minard’s layered technique as described by (Tufte, 2001) will also be investigated to see if they can be generalized to visualization tools such as t-SNE. Ultimately, this research looks to add to knowledge by finding a way to advance how visualization can train the human to understand the machine. 
 
-### **Bibliography **
+### Bibliography
 
 A.I. Experiments: Visualizing High-Dimensional Space. 2015. [YouTube]. Google Developers. Available at https://www.youtube.com/watch?v=wvsE8jm1GzE. Accessed on 3/10/18. 
-Ishibuchi, H., Nojima, Y., 2007. Analysis of interpretability-accuracy tradeoff of fuzzy systems by multiobjective fuzzy genetics-based machine learning. Int. J. Approx. Reason. 44, 4–31. https://doi.org/10.1016/j.ijar.2006.01.004 
-Krakovna, V., 2016. KRAKOVNA-DISSERTATION-2016.pdf. Harvard University. 
-Maaten, L. van der, Hinton, G., 2008. Visualizing data using t-SNE. J. Mach. Learn. Res. 9, 2579–2605. Microsoft, 2018. The Future Computed. Microsoft. 
-Smart Vision Europe, 2015. [Blog]. Data Mining Phases. Available at http://crisp-dm.eu/reference- model/. Accessed on 3/10/18. 
-Tufte, E.R., 2001. The Visual Display of Quantitative Information, Second Edition, fifth printing. ed. Graphics Press. 
-Wongsuphasawat, K., Smilkov, D., Wexler, J., Wilson, J., Mané, D., Fritz, D., Krishnan, D., Viégas, F.B., Wattenberg, M., 2018. Visualizing Dataflow Graphs of Deep Learning Models in TensorFlow. IEEE Trans. Vis. Comput. Graph. 24, 1–12. 
 
+Ishibuchi, H., Nojima, Y., 2007. Analysis of interpretability-accuracy tradeoff of fuzzy systems by multiobjective fuzzy genetics-based machine learning. Int. J. Approx. Reason. 44, 4–31. https://doi.org/10.1016/j.ijar.2006.01.004.
+
+Krakovna, V., 2016. KRAKOVNA-DISSERTATION-2016.pdf. Harvard University. 
+
+Maaten, L. van der, Hinton, G., 2008. Visualizing data using t-SNE. J. Mach. Learn. Res. 9, 2579–2605. Microsoft, 2018. The Future Computed. Microsoft. 
+
+Smart Vision Europe, 2015. [Blog]. Data Mining Phases. Available at http://crisp-dm.eu/reference- model/. Accessed on 3/10/18. 
+
+Tufte, E.R., 2001. The Visual Display of Quantitative Information, Second Edition, fifth printing. ed. Graphics Press. 
+
+Wongsuphasawat, K., Smilkov, D., Wexler, J., Wilson, J., Mané, D., Fritz, D., Krishnan, D., Viégas, F.B., Wattenberg, M., 2018. Visualizing Dataflow Graphs of Deep Learning Models in TensorFlow. IEEE Trans. Vis. Comput. Graph. 24, 1–12. 
